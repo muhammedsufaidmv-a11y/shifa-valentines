@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Shifa Jasmin ❤️</title>
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Georgia, serif;
+  background: linear-gradient(#0a0a0a, #111);
+  color: #d4af37;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* STARS */
+.star {
+  position: absolute;
+  background: #d4af37;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  animation: floatStar 6s linear infinite;
+}
+@keyframes floatStar {
+  0% { transform: translateY(0); opacity: 0; }
+  50% { opacity: 1; }
+  100% { transform: translateY(-100vh); opacity: 0; }
+}
+
+/* LOCK SCREEN */
+.lock-screen {
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  background: #000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.lock-screen h2 {
+  color: #d4af37;
+  font-size: 1.8em;
+  text-align: center;
+  margin-bottom: 15px;
+}
+input, button {
+  padding: 12px;
+  border-radius: 20px;
+  font-size: 1em;
+}
+input {
+  width: 70%;
+  max-width: 250px;
+  border: 1px solid #d4af37;
+  background: transparent;
+  color: #fff;
+  text-align: center;
+  margin-top: 10px;
+}
+button {
+  margin-top: 15px;
+  border: 2px solid #d4af37;
+  background: transparent;
+  color: #d4af37;
+  cursor: pointer;
+}
+button:hover {
+  background: #d4af37;
+  color: #000;
+}
+
+/* MAIN CONTENT */
+.container {
+  padding: 30px 10px;
+  display: none;
+  text-align: center;
+}
+h1 {
+  font-size: 2.8em;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px #d4af37, 0 0 20px #d4af37, 0 0 30px #fff;
+  animation: glowText 2s ease-in-out infinite alternate;
+}
+@keyframes glowText {
+  0% { text-shadow: 0 0 5px #d4af37,0 0 10px #d4af37; }
+  100% { text-shadow: 0 0 20px #d4af37,0 0 40px #fff; }
+}
+
+/* PHOTO */
+.photo img {
+  width: 75%;
+  max-width: 300px;
+  border-radius: 20px;
+  border: 3px solid #d4af37;
+  box-shadow: 0 0 30px rgba(212,175,55,0.8);
+  margin-top: 20px;
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0% { box-shadow: 0 0 30px rgba(212,175,55,0.8); }
+  50% { box-shadow: 0 0 50px rgba(212,175,55,1); }
+  100% { box-shadow: 0 0 30px rgba(212,175,55,0.8); }
+}
+
+.message {
+  max-width: 90%;
+  margin: 20px auto;
+  font-size: 1em;
+  line-height: 1.6;
+  color: #fff;
+  display: none;
+  white-space: pre-line;
+}
+
+.counter {
+  margin-top: 15px;
+  font-size: 1em;
+  color: #fff;
+}
+
+#loveMap {
+  margin-top: 20px;
+  width: 90%;
+  max-width: 800px;
+  height: 200px;
+}
+
+.footer {
+  margin-top: 40px;
+  color: #ccc;
+  font-size: 0.9em;
+}
+</style>
+</head>
+<body>
+
+<!-- STARS -->
+<script>
+for(let i=0;i<50;i++){
+  let s=document.createElement("div");
+  s.className="star";
+  s.style.top=Math.random()*100+"vh";
+  s.style.left=Math.random()*100+"vw";
+  s.style.width=Math.random()*3+"px";
+  s.style.height=Math.random()*3+"px";
+  document.body.appendChild(s);
+}
+</script>
+
+<!-- LOCK -->
+<div class="lock-screen" id="lockScreen">
+  <h2>Enter Password to Open ❤️</h2>
+  <input type="password" id="passwordInput" placeholder="Enter Password">
+  <button onclick="checkPassword()">Unlock</button>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container" id="mainContent">
+  <h1>Shifa Jasmin</h1>
+  <h2>My Forever. My Always.</h2>
+
+  <div class="photo">
+    <img src="https://i.postimg.cc/prX2VjnZ/IMG-3916-1-1.jpg" alt="Us">
+  </div>
+
+  <div class="counter" id="counter"></div>
+
+  <button onclick="showMessage()">Open My Heart 💌</button>
+  <div class="message" id="loveMessage"></div>
+
+  <h2>No Distance Can Break Us 🌏</h2>
+
+  <!-- MAP -->
+  <svg id="loveMap" viewBox="0 0 800 400">
+    <rect width="800" height="400" fill="#111"></rect>
+    <circle cx="200" cy="180" r="8" fill="#d4af37"/>
+    <text x="210" y="185" fill="#d4af37" font-size="14">UAE</text>
+    <circle cx="600" cy="200" r="8" fill="#d4af37"/>
+    <text x="610" y="205" fill="#d4af37" font-size="14">India</text>
+    <line id="mapLine" x1="200" y1="180" x2="600" y2="200" stroke="#d4af37" stroke-width="2"/>
+    <text id="heartDot" font-size="24">❤️</text>
+  </svg>
+
+  <!-- YOUTUBE MUSIC -->
+  <iframe id="ytplayer"
+    width="0" height="0"
+    src="https://www.youtube.com/embed/YML6qu6-6V4?autoplay=1&loop=1&playlist=YML6qu6-6V4&controls=0&modestbranding=1"
+    frameborder="0"
+    allow="autoplay; encrypted-media">
+  </iframe>
+
+  <div class="footer">Love has no borders 🌟</div>
+</div>
+
+<script>
+// PASSWORD
+var correctPassword = "shifa";
+function checkPassword() {
+  if (document.getElementById("passwordInput").value === correctPassword) {
+    document.getElementById("lockScreen").style.display = "none";
+    document.getElementById("mainContent").style.display = "block";
+    startTypewriter();
+  } else {
+    alert("Wrong password ❤️");
+  }
+}
+
+// TYPEWRITER
+var loveText = `My Shifa,
+
+Distance may test us,
+but it will never break us.
+
+Every call, every message,
+every moment of waiting —
+is building our forever.
+
+From October 12, 2024,
+my heart chose you.
+
+You'll always be my Valentine 💝
+
+I didn’t choose you because it was easy.
+I chose you because you are my peace.
+
+Forever yours,
+Sufaid ❤️`;
+
+function startTypewriter() {
+  var i = 0, txtEl = document.getElementById("loveMessage");
+  txtEl.style.display = "block";
+  function type() {
+    if(i<loveText.length){ txtEl.innerHTML += loveText.charAt(i++); setTimeout(type,40); }
+  }
+  type();
+}
+
+function showMessage(){ document.getElementById("loveMessage").style.display="block"; }
+
+// LOVE COUNTER
+var startDate = new Date("October 12, 2024").getTime();
+setInterval(function(){
+  var now = new Date().getTime();
+  var diff = now - startDate;
+  var d = Math.floor(diff/(1000*60*60*24));
+  var h = Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+  document.getElementById("counter").innerText = `Loving you for: ${d} days & ${h} hours ❤️`;
+},1000);
+
+// MAP HEART ANIMATION
+var heartDot=document.getElementById("heartDot");
+var startX=200,startY=180,endX=600,endY=200,t=0;
+function animateHeart(){ t+=0.005;if(t>1)t=0; heartDot.setAttribute("x",startX+(endX-startX)*t); heartDot.setAttribute("y",startY+(endY-startY)*t); requestAnimationFrame(animateHeart);}
+animateHeart();
+
+// MAP LINE SPARKLE
+var line=document.getElementById("mapLine");
+var dashOffset=0;
+setInterval(function(){ dashOffset-=2; line.setAttribute("stroke-dasharray","10,10"); line.setAttribute("stroke-dashoffset",dashOffset); },50);
+</script>
+
+</body>
+</html>
